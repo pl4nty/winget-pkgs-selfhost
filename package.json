@@ -15,6 +15,6 @@
 	"devDependencies": {
 		"oxfmt": "0.80.0",
 		"oxlint": "1.95.0",
-		"oxlint-tsgolint": "0.25.0"
+		"oxlint-tsgolint": "7.0.2009"
 	}
 }
