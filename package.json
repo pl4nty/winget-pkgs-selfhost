@@ -13,7 +13,7 @@
 	},
 	"dependencies": {
 		"@ai-sdk/groq": "4.0.88",
-		"anthelion": "github:UnownPlain/anthelion-external#2b4491050bf74234cda50ac9fbda92317ae69e9f",
+		"anthelion": "github:UnownPlain/anthelion-external#246a0d2d670d76bf4c783e8833755b96bdd6b554",
 		"fflate": "0.8.3",
 		"unicode-case-folding": "1.1.2"
 	},
