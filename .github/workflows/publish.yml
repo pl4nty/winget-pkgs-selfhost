@@ -104,7 +104,7 @@ jobs:
             if: vars.STORAGE_BACKEND == 's3'
             uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
             with:
-              version: 2026.12.1
+              version: 2026.12.2
               install_args: rclone
 
       - parallel:
