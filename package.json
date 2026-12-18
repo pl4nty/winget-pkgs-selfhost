@@ -13,15 +13,15 @@
 	},
 	"dependencies": {
 		"@ai-sdk/groq": "4.0.88",
-		"anthelion": "github:UnownPlain/anthelion-external#929316fa5480bda7d4f78c79fd89cfd558e4c931",
+		"anthelion": "github:UnownPlain/anthelion-external#1c975ebcf53ca99ae67abc3e1e5443170ced2f7a",
 		"fflate": "0.8.3",
 		"unicode-case-folding": "1.1.2"
 	},
 	"devDependencies": {
 		"@parcel/codeframe": "2.16.4",
 		"@types/bun": "1.4.5",
-		"oxfmt": "0.82.0",
-		"oxlint": "1.97.0",
+		"oxfmt": "0.83.0",
+		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.0.2009"
 	}
 }
