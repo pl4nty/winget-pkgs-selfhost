@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "anthelion": "github:UnownPlain/anthelion-external#929316fa5480bda7d4f78c79fd89cfd558e4c931",
+        "anthelion": "github:UnownPlain/anthelion-external#1c975ebcf53ca99ae67abc3e1e5443170ced2f7a",
       },
       "devDependencies": {
         "oxfmt": "0.82.0",
@@ -14,11 +14,11 @@
     },
   },
   "packages": {
-    "@ai-sdk/gateway": ["@ai-sdk/gateway@4.0.161", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.87", "@vercel/oidc": "3.2.0" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-x3UcBMfBemlzrMG7oVca3fKcwlYBNMz8SCdMl8pAkMlj4uXSNn02w+untMNX9F46Cll/Z2mBhRX85Ut5RWbKVw=="],
+    "@ai-sdk/gateway": ["@ai-sdk/gateway@4.0.166", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.91", "@vercel/oidc": "3.2.0" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-lZ3TjNFGISZNg3EkoV9N3AhL/zFu9nhu0Q+sivjY6HXsFxE6z0tm8nyicr02l20F0WGQDe0w7Dn/UA9Fhl2TrQ=="],
 
     "@ai-sdk/provider": ["@ai-sdk/provider@4.0.40", "", { "dependencies": { "json-schema": "^0.4.0" } }, "sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA=="],
 
-    "@ai-sdk/provider-utils": ["@ai-sdk/provider-utils@5.0.87", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@standard-schema/spec": "^1.1.0", "@workflow/serde": "4.1.0", "eventsource-parser": "^3.1.1" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-sBCPLn2nKKgBw6p5Fn/w5CmNnBQaKfAcsQYe4MC2oNur87lz8/ZtwT/EM1lEqzFkqLyK4HQGxfjz+pPRkzmCzQ=="],
+    "@ai-sdk/provider-utils": ["@ai-sdk/provider-utils@5.0.91", "", { "dependencies": { "@ai-sdk/provider": "4.0.40", "@standard-schema/spec": "^1.1.0", "@workflow/serde": "4.1.0", "eventsource-parser": "^3.1.1" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-gNjTUeXwwvVjZuHLl8jYBmrimK8Z8ah7ZoLkZmvDlHXImUEvMfMKT3S2rQRG1jBPxXXRYFygmC5X1cNoeUnSTg=="],
 
     "@octokit/app": ["@octokit/app@16.1.5", "", { "dependencies": { "@octokit/auth-app": "^8.3.1", "@octokit/auth-unauthenticated": "^7.0.5", "@octokit/core": "^7.0.8", "@octokit/oauth-app": "^8.0.4", "@octokit/plugin-paginate-rest": "^16.0.0", "@octokit/types": "^18.0.0", "@octokit/webhooks": "^14.3.0" } }, "sha512-eM/zIfRTkYg/CJpEzxA8B18Oooqr3+NtGztkfwPaPzORVll/l4aFfOVyYuGURqAHTFVcStrvXQm6wsE0eblh8g=="],
 
@@ -158,49 +158,49 @@
 
     "@oxlint/binding-win32-x64-msvc": ["@oxlint/binding-win32-x64-msvc@1.97.0", "", { "os": "win32", "cpu": "x64" }, "sha512-zLJxu29XS+qosbfcKiwCap8tuHmSpGAWY3HYKSg60rd4xaEOucVqqlJaU6Ee60zPivahQGOHrfKxro5n5p59ww=="],
 
-    "@rcompat/assert": ["@rcompat/assert@0.17.0", "", { "dependencies": { "@rcompat/error": "^0.12.0", "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.20.0" } }, "sha512-YrNEgR9ITAqP2MX/JKgKqfsAY9RUG9BzpRQ7YkIfVYTRz0CoP09KH76mBG1eJVZBnDP9i2apItQlvpYPQY1OXA=="],
+    "@rcompat/assert": ["@rcompat/assert@0.18.0", "", { "dependencies": { "@rcompat/error": "^0.13.0", "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.21.0" } }, "sha512-sE1IfJIKr28QoUv/3yivRdZ2kRYnLUIj094rM2KlcI+gCcZgZRQQ7t3yJ1R8d3VB6TLW+45GA8MnB+6tAupu1g=="],
 
-    "@rcompat/dict": ["@rcompat/dict@0.14.0", "", { "dependencies": { "@rcompat/assert": "^0.17.0", "@rcompat/is": "^0.14.0" } }, "sha512-51lSm6ODaLpkyGktj5TguvElGk+OiVHSqsSTwaN8d0iideJl6W5E2hACeim5O8t9Vtt/aAIw38DFmt8GnT8XTQ=="],
+    "@rcompat/dict": ["@rcompat/dict@0.15.0", "", { "dependencies": { "@rcompat/assert": "^0.18.0", "@rcompat/is": "^0.14.0" } }, "sha512-O0OiK4Y1U0dzYsEC1svyXBEDm9VceCwUdvBU8P+X+dGNbc34LyRMMJWhiYSvMjBKVPaOrgFLbz/PLvay3ua2+Q=="],
 
-    "@rcompat/error": ["@rcompat/error@0.12.0", "", { "dependencies": { "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.20.0" } }, "sha512-tfe2UnlPjZ1K7eoFnJwdlMRHy5RB5kisQiw5A6+aWP428Qsluc064VngNNq/22JUwWS2EIgZQPBpFcuugWaxkQ=="],
+    "@rcompat/error": ["@rcompat/error@0.13.0", "", { "dependencies": { "@rcompat/is": "^0.14.0", "@rcompat/type": "^0.21.0" } }, "sha512-n0j6OrGLtKPyuLA+vqhAvpnjt/mCpN3ywrJ+yuW6eeInKmwNM9LtPRzECsW5xPugJOdv+J3n1/TicY8zd73ceQ=="],
 
-    "@rcompat/fs": ["@rcompat/fs@0.42.0", "", { "dependencies": { "@rcompat/assert": "^0.17.0", "@rcompat/dict": "^0.14.0", "@rcompat/error": "^0.12.0", "@rcompat/is": "^0.14.0" } }, "sha512-96+wrw1ALAzxdCkcZPyzSi8Es+nV2EIcgNcgCOmpFUVw1+rVEsVCP+Ap3zKfmp5KCVnvRUZpdipkQmCMz/PBBw=="],
+    "@rcompat/fs": ["@rcompat/fs@0.45.0", "", { "dependencies": { "@rcompat/assert": "^0.18.0", "@rcompat/dict": "^0.15.0", "@rcompat/error": "^0.13.0", "@rcompat/is": "^0.14.0" } }, "sha512-BVpfs35ehLJQlGb3oHoJTRaIjt9YLR795c7HGkwYd/dii31quy7BZMNDIKmClqamCm7GMEOe7lBlAE5nEqteig=="],
 
     "@rcompat/is": ["@rcompat/is@0.14.0", "", {}, "sha512-vBXpGDVjWZ03NCPUBdF1jQz0jdxDQ0tAR/mw3gC7DHNxBK7yNyxoEjSNhveCWV7ViUUyi3ltGPzgl5qAY+vPgQ=="],
 
-    "@rcompat/type": ["@rcompat/type@0.20.0", "", {}, "sha512-oKuWc6bMH1rV6aHSqDiI4KRU5fbLdu+Px5qmu9JU/n16RjyaXaQ/LdAzNiNEv7WEsMe4eg1HMBZOVr7YOdWI7A=="],
+    "@rcompat/type": ["@rcompat/type@0.21.0", "", {}, "sha512-hWbtenWzDGos/Mc+qr1dBq2DHgjFK+gxyRTCRxGbOh6XhqF5nYFB+HnsoR218MM0h81PKOcp3tXMu6gL94VaPw=="],
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
     "@types/aws-lambda": ["@types/aws-lambda@8.10.165", "", {}, "sha512-zV/gCSRMFsLEmU/IjbDSP62ASJYKQx2CGR1nuwUFJapA3kDYdB1xQ9JUkUDo+N0Mx9j69qTJK6i41ZpGvILvQQ=="],
 
-    "@unownplain/anthelion-komac": ["@unownplain/anthelion-komac@0.0.91", "", { "optionalDependencies": { "@unownplain/anthelion-komac-darwin-arm64": "0.0.91", "@unownplain/anthelion-komac-darwin-x64": "0.0.91", "@unownplain/anthelion-komac-linux-arm64-gnu": "0.0.91", "@unownplain/anthelion-komac-linux-arm64-musl": "0.0.91", "@unownplain/anthelion-komac-linux-x64-gnu": "0.0.91", "@unownplain/anthelion-komac-linux-x64-musl": "0.0.91", "@unownplain/anthelion-komac-win32-arm64-msvc": "0.0.91", "@unownplain/anthelion-komac-win32-x64-msvc": "0.0.91" } }, "sha512-uo9d3ruk9Yi+dofkTUjzaINJt3nA1Aa1J9BfSldej40LoEnUjnuFlALMTSJF0YWiJaoEYoN0E54UBQVh9BVGLQ=="],
+    "@unownplain/anthelion-komac": ["@unownplain/anthelion-komac@0.0.93", "", { "optionalDependencies": { "@unownplain/anthelion-komac-darwin-arm64": "0.0.93", "@unownplain/anthelion-komac-darwin-x64": "0.0.93", "@unownplain/anthelion-komac-linux-arm64-gnu": "0.0.93", "@unownplain/anthelion-komac-linux-arm64-musl": "0.0.93", "@unownplain/anthelion-komac-linux-x64-gnu": "0.0.93", "@unownplain/anthelion-komac-linux-x64-musl": "0.0.93", "@unownplain/anthelion-komac-win32-arm64-msvc": "0.0.93", "@unownplain/anthelion-komac-win32-x64-msvc": "0.0.93" } }, "sha512-+Y3GgVzOUeaeCNPGCwxPEuava8jYulIHGt8H860CRVZhNZBndn0er7be9tYLhOkBQdPe+1nqtnt1sqaruOnmQw=="],
 
-    "@unownplain/anthelion-komac-darwin-arm64": ["@unownplain/anthelion-komac-darwin-arm64@0.0.91", "", { "os": "darwin", "cpu": "arm64" }, "sha512-W2wcfg81Wvgv0DzRpxLHjo6Jag1GdAatSYM6+IXC3bxDUZY1CvrtQ8Bce7HRpStTZQafvM8u/aR6dw1lpQPSDQ=="],
+    "@unownplain/anthelion-komac-darwin-arm64": ["@unownplain/anthelion-komac-darwin-arm64@0.0.93", "", { "os": "darwin", "cpu": "arm64" }, "sha512-1Uv539yJWwJwRKeCCGaN8QaXLkGXJwPTiWgGGwnKhNG5ZfUiFknm2Ua8ams3jwuoxXTFRhgd65gml8Rc5gLspw=="],
 
-    "@unownplain/anthelion-komac-darwin-x64": ["@unownplain/anthelion-komac-darwin-x64@0.0.91", "", { "os": "darwin", "cpu": "x64" }, "sha512-DtVZm5ZMGV2YiVZefnZX1q8en9W3VyX6BBw4OW8QoD8m65i3T/d3zteY/tKOOwbjvyYlmZywJHRxiE+pXLzW+Q=="],
+    "@unownplain/anthelion-komac-darwin-x64": ["@unownplain/anthelion-komac-darwin-x64@0.0.93", "", { "os": "darwin", "cpu": "x64" }, "sha512-Y49d1HUX73Wwd7apwYZJG66beoAUhmAODDG+mjLiM9nZmMuWP/QUouURXN/VQVNAL6vMxlc0v3uhOuBHdpmrbQ=="],
 
-    "@unownplain/anthelion-komac-linux-arm64-gnu": ["@unownplain/anthelion-komac-linux-arm64-gnu@0.0.91", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-BG+miHk1epb0v40/vy1H2IJ+DxdJ7AJGppwz91RhEZ3URhaKPKvJe3zure3DbVBEnBpWz9bOut+m0ca+azHMjg=="],
+    "@unownplain/anthelion-komac-linux-arm64-gnu": ["@unownplain/anthelion-komac-linux-arm64-gnu@0.0.93", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-sfEvcT5/rmhHHUJgKOhPu4BrfG09ASAhr1ovxge+1KKRjMJ82ELi8y4xysL8rcHLcpnwKrCKNPqSWBCB/ea0Ug=="],
 
-    "@unownplain/anthelion-komac-linux-arm64-musl": ["@unownplain/anthelion-komac-linux-arm64-musl@0.0.91", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-b9xbKvtIYEXSiBnNfy2xpz/xT9jNnfKEAwomJFrqGoopmhg20haUYr9cN5yFjwpB6XqEHomndrYwf/37Y8xIZQ=="],
+    "@unownplain/anthelion-komac-linux-arm64-musl": ["@unownplain/anthelion-komac-linux-arm64-musl@0.0.93", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-pYpSXRSdl9VlKMzKv6DIfp6e7jJxkwkDrIPxJlNtP5C2vabGaOIAI0ZKpEg6qUf0HbkJeq0vVrzzz7JiH3gpww=="],
 
-    "@unownplain/anthelion-komac-linux-x64-gnu": ["@unownplain/anthelion-komac-linux-x64-gnu@0.0.91", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-YYdvKRcacXZicrRqwBfmK+FxdT9diE3+mGz6jrV9TXJduUrMBQxOPpLNIZPv90k3+psB5B8iB6aZbgHgJryHbQ=="],
+    "@unownplain/anthelion-komac-linux-x64-gnu": ["@unownplain/anthelion-komac-linux-x64-gnu@0.0.93", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-MAgnnOpYOGYbqiln1SVU2a0UoHlP2wtx/PuOY1vD7IHQUggEOQjJxy4t/WT/365/GAfSfmZpw+M/h+FfXdc5fQ=="],
 
-    "@unownplain/anthelion-komac-linux-x64-musl": ["@unownplain/anthelion-komac-linux-x64-musl@0.0.91", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-lm3/CvBeVptrEsMkYXS6jlTe0Sk892xzMpbqpDT5PQHJF0GBJKobNIpqJFwcfAk62UVu3Q9OXdWI1mhBAQxxIg=="],
+    "@unownplain/anthelion-komac-linux-x64-musl": ["@unownplain/anthelion-komac-linux-x64-musl@0.0.93", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-RPKOy4eMj52eaH1J5cpuIwoKG+Ec+SaKAP0NQnMGjsVciQioH0Fbb8eZVmUe1rzeN1QQ08lZMLR1d8NJtd+NnA=="],
 
-    "@unownplain/anthelion-komac-win32-arm64-msvc": ["@unownplain/anthelion-komac-win32-arm64-msvc@0.0.91", "", { "os": "win32", "cpu": "arm64" }, "sha512-MIdwSP1u4AE+pIoeuMhjI4oc8c4p8TIpWTjg9la6CiuuvTU1AkBMGxyOsCqVublK5oViYw+gQUoksz/2JerPuA=="],
+    "@unownplain/anthelion-komac-win32-arm64-msvc": ["@unownplain/anthelion-komac-win32-arm64-msvc@0.0.93", "", { "os": "win32", "cpu": "arm64" }, "sha512-Nlwnf/kHz4EhJ0GRll6z70rwL0ot0hZPKAOoE6KgVAJr5SC3UQNLn87gOFPPkGnvGusqNBnhuGCwTD6lm/DAVg=="],
 
-    "@unownplain/anthelion-komac-win32-x64-msvc": ["@unownplain/anthelion-komac-win32-x64-msvc@0.0.91", "", { "os": "win32", "cpu": "x64" }, "sha512-C+uyJjt9L5G9A1jGJ43NykQUxrC6xNxVw48fOVDczWSSgYhGU16qiTbZgUdW6h0q9GWY53xGKUK6xlSDQzE45A=="],
+    "@unownplain/anthelion-komac-win32-x64-msvc": ["@unownplain/anthelion-komac-win32-x64-msvc@0.0.93", "", { "os": "win32", "cpu": "x64" }, "sha512-Jte8hHSiAC6uYjN5QDtZGROBuc8IpEfzu7eJXynDdDe1k0gS7I3cKkE3W+oyQ7I6KAKlHfq1JMC/Gf01SWY3Lg=="],
 
     "@vercel/oidc": ["@vercel/oidc@3.2.0", "", {}, "sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug=="],
 
     "@workflow/serde": ["@workflow/serde@4.1.0", "", {}, "sha512-pav4F2BoirECWR7Nf1TKt+2eETcBj7jj4cBefQ8VXQCA6NPkaKeLfj/zMgi+3zYV5ZIBT4GuUiphsj0/b9hPQQ=="],
 
-    "ai": ["ai@7.0.188", "", { "dependencies": { "@ai-sdk/gateway": "4.0.161", "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.87" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-0JnV6UFtC6TuNn+yQVezEIMOBmf8ZwPeazpDaNOMFiSiMlT3ynQFM+8WID4e+yvqBmHC5wXoRcwNNO2P5qPePw=="],
+    "ai": ["ai@7.1.4", "", { "dependencies": { "@ai-sdk/gateway": "4.0.166", "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.91" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-4mxqX35u/jj9aldNSWFdNw0a4b1GV6MHrsfKwOWSFiZYtgs7em8n4aFJjx9hnKF1TeDB/U1Teo1RF4iqctM5Xw=="],
 
-    "ansis": ["ansis@4.5.0", "", {}, "sha512-KwIVkfFfJSSzBmZhDGuTmkhWqTdyB5oNVzzznBJbBZ5bZtHiqSrcugRF0RKJKT4Ss3d7ZrcjnlFVDlQNmtWfWw=="],
+    "ansis": ["ansis@4.5.1", "", {}, "sha512-2YNYi/Tu5BEzJw94iAS0W5WC7crcZBY5uLTc+rh360JQ6kIRQoNdRBqu7DSpu/hv2Y+PKkknZGI4H1SJzWdEig=="],
 
-    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#929316f", { "dependencies": { "@rcompat/fs": "0.42.0", "@unownplain/anthelion-komac": "0.0.91", "ai": "7.0.188", "ansis": "4.5.0", "es-toolkit": "1.53.2", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-929316f", "sha512-yQjkZ/EmZL+pdwOxV6W1HtV8pe/NiJJwut5g0CwALCaYPB8rpWUlzcdYamtJLFqZFFSwYVOYa7DTUTod5ZGn7g=="],
+    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#1c975eb", { "dependencies": { "@rcompat/fs": "0.45.0", "@unownplain/anthelion-komac": "0.0.93", "ai": "7.1.4", "ansis": "4.5.1", "es-toolkit": "1.54.0", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-1c975eb", "sha512-5NGrOeP59JrwF/WdUqXYXLl+LGV26SJUqieQGp5nyL8zlYV413mUrgxq7HseGRaHkuN96annxdveFPTbPS5ucw=="],
 
     "before-after-hook": ["before-after-hook@4.0.0", "", {}, "sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ=="],
 
@@ -208,7 +208,7 @@
 
     "content-type": ["content-type@3.1.1", "", {}, "sha512-GW4qUsfFo59d0HbUibDlWv5wPz+vAAcaTWbKIuKCf0JkC7wWkSyf8f13IpXn5JkeMlB2P8iTSSIjwXljorg2vA=="],
 
-    "es-toolkit": ["es-toolkit@1.53.2", "", {}, "sha512-iUqZ+NlwH4jUgRmXZUxFBsV/9762TQEa1O4IXLFBmDEjVHScBytKuseX23I0+v9ShZ5MYxEx6WKNzm6IPnex8g=="],
+    "es-toolkit": ["es-toolkit@1.54.0", "", {}, "sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ=="],
 
     "eventsource-parser": ["eventsource-parser@3.1.1", "", {}, "sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ=="],
 
