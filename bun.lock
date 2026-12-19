@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "anthelion": "github:UnownPlain/anthelion-external#1c975ebcf53ca99ae67abc3e1e5443170ced2f7a",
+        "anthelion": "github:UnownPlain/anthelion-external#630fa611cb88b78e4bf67a2bf38053805c8eb09b",
       },
       "devDependencies": {
         "oxfmt": "0.83.0",
@@ -198,9 +198,9 @@
 
     "ai": ["ai@7.1.4", "", { "dependencies": { "@ai-sdk/gateway": "4.0.166", "@ai-sdk/provider": "4.0.40", "@ai-sdk/provider-utils": "5.0.91" }, "peerDependencies": { "zod": "^3.25.76 || ^4.1.8" } }, "sha512-4mxqX35u/jj9aldNSWFdNw0a4b1GV6MHrsfKwOWSFiZYtgs7em8n4aFJjx9hnKF1TeDB/U1Teo1RF4iqctM5Xw=="],
 
-    "ansis": ["ansis@4.5.1", "", {}, "sha512-2YNYi/Tu5BEzJw94iAS0W5WC7crcZBY5uLTc+rh360JQ6kIRQoNdRBqu7DSpu/hv2Y+PKkknZGI4H1SJzWdEig=="],
+    "ansis": ["ansis@4.6.0", "", {}, "sha512-wz6SzXjMHELF8Q0dvMj3HKSRvnOxFwE91kH2BSgAf3ogDujfsjCdwUAsMfKtFonIIH8zSJHJXjeeDeyBkUP5ZQ=="],
 
-    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#1c975eb", { "dependencies": { "@rcompat/fs": "0.45.0", "@unownplain/anthelion-komac": "0.0.93", "ai": "7.1.4", "ansis": "4.5.1", "es-toolkit": "1.54.0", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-1c975eb", "sha512-5NGrOeP59JrwF/WdUqXYXLl+LGV26SJUqieQGp5nyL8zlYV413mUrgxq7HseGRaHkuN96annxdveFPTbPS5ucw=="],
+    "anthelion": ["anthelion@github:UnownPlain/anthelion-external#630fa61", { "dependencies": { "@rcompat/fs": "0.45.0", "@unownplain/anthelion-komac": "0.0.93", "ai": "7.1.4", "ansis": "4.6.0", "es-toolkit": "1.54.0", "ky": "2.3.0", "octokit": "5.0.7", "txml": "6.0.4", "zod": "4.6.7" }, "bin": { "anthelion": "./dist/bin/main.js", "anthelion-test": "./dist/bin/test.js" } }, "UnownPlain-anthelion-external-630fa61", "sha512-QRNYSrfTn5i3scmHY1wPbonfDSIVISi9WY4KbPGn/g9BEwhBj8+czutRKuU07aEfqfC4cq3ujjQSp009PYUl/g=="],
 
     "before-after-hook": ["before-after-hook@4.0.0", "", {}, "sha512-q6tR3RPqIB1pMiTRMFcZwuG5T8vwp+vUvEG0vuI6B+Rikh5BfPp2fQ82c925FOs+b0lcFQ8CFrL+KbilfZFhOQ=="],
 
