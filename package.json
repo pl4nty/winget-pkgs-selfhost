@@ -10,7 +10,7 @@
 		"manifests:fix": "bun scripts/lint-manifests.mjs --fix"
 	},
 	"dependencies": {
-		"anthelion": "github:UnownPlain/anthelion-external#1c975ebcf53ca99ae67abc3e1e5443170ced2f7a"
+		"anthelion": "github:UnownPlain/anthelion-external#630fa611cb88b78e4bf67a2bf38053805c8eb09b"
 	},
 	"devDependencies": {
 		"oxfmt": "0.83.0",
