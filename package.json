@@ -13,8 +13,8 @@
 		"anthelion": "github:UnownPlain/anthelion-external#65693c7ace2a48d8c3de6107076270b6ec49a153"
 	},
 	"devDependencies": {
-		"oxfmt": "0.83.0",
-		"oxlint": "1.98.0",
-		"oxlint-tsgolint": "7.0.2009"
+		"oxfmt": "0.84.0",
+		"oxlint": "1.99.0",
+		"oxlint-tsgolint": "7.1.2000"
 	}
 }
